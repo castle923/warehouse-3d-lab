@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.building.usdc
+/ucode.elf
+/.env
+/.env.*
+/.venv/
+/AGENTS.md
+/PLAN.md
+/STATUS.md

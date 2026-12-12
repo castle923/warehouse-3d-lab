@@ -1,0 +1,4 @@
+*.cmd text eol=crlf
+*.py text eol=lf
+*.usdc binary
+*.png binary
